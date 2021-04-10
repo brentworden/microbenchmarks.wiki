@@ -25,7 +25,7 @@ This benchmark compares the performance of several Apache Beam `Coder` approache
     customCoder:bytes        thrpt  200  19095.000                #
  
 ## Relative Throughput Improvement
-_Higher numbers are better._
+Benchmarks are listed in order from best performer to worst performer.  Relative improvement is based on the percentage increase compared to the worst performer.  _Higher numbers are better._
 
 | Benchmark         | Rel. Improvement |
 | ----------------- | ---------------: |                 
@@ -34,10 +34,10 @@ _Higher numbers are better._
 | serializableCoder |    0.0%          |
  
 ## Relative Encoding Size Improvement
-_Lower numbers are better._
+Benchmarks are listed in order from best performer to worst performer.  Relative improvement is based on the percentage decrease compared to the worst performer.  _Lower numbers are better._
 
 | Benchmark               | Rel. Improvement |
 | ----------------------- | ---------------: |                 
-| customCoder:bytes.      | -62.7%           |
-| avroCoder:bytes.        | -59.8%           |
+| customCoder:bytes       | -62.7%           |
+| avroCoder:bytes         | -59.8%           |
 | serializableCoder:bytes |   0.0%           |
