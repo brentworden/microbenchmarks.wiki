@@ -5,6 +5,6 @@
   * [Hash Map Value Iteration](Hash-Map-Value-Iteration)
   * [Json Validation](Json-Validation)
   * [Object Mapper Singleton](Object-Mapper-Singleton)
-  * [Object Mapper Write Bytes](Object-Mapper-Write-Bytes)
+  * [Object Mapper Write Object as Bytes](Object-Mapper-Write-Object-As-Bytes)
   * [Regex](Regex)
   * [String Concatenation](String-Concatenation)

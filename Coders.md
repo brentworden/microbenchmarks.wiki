@@ -29,7 +29,7 @@ Coders.customCoder:bytes        thrpt  200  19907.000                 #
 Coders.serializableCoder        thrpt  200    200.262 ±   2.040  ops/ms
 Coders.serializableCoder:bytes  thrpt  200  52778.000                 #
 ```
- 
+
 ## Relative Throughput Improvement
 Benchmarks are listed in order from best performer to worst performer.  Relative improvement is based on the percentage increase compared to the worst performer.  _Higher numbers are better._
 
@@ -38,7 +38,7 @@ Benchmarks are listed in order from best performer to worst performer.  Relative
 | Coders.customCoder       | 2957%            |
 | Coders.avroCoder         |  494%            |
 | Coders.serializableCoder |    0%            |
- 
+
 ## Relative Encoding Size Improvement
 Benchmarks are listed in order from best performer to worst performer.  Relative improvement is based on the percentage decrease compared to the worst performer.  _Lower numbers are better._
 
@@ -47,3 +47,27 @@ Benchmarks are listed in order from best performer to worst performer.  Relative
 | Coders.customCoder:bytes       | -62.28%          |
 | Coders.avroCoder:bytes         | -58.47%          |
 | Coders.serializableCoder:bytes |   0.00%          |
+
+## Environment
+
+### Computer
+
+```
+Model Name:	MacBook Pro
+Model Identifier:	MacBookPro15,1
+Processor Name:	6-Core Intel Core i7
+Processor Speed:	2.6 GHz
+Number of Processors:	1
+Total Number of Cores:	6
+L2 Cache (per Core):	256 KB
+L3 Cache:	12 MB
+Hyper-Threading Technology:	Enabled
+Memory:	16 GB
+```
+
+### Java Runtime
+```
+openjdk version "11.0.7" 2020-04-14
+OpenJDK Runtime Environment AdoptOpenJDK (build 11.0.7+10)
+OpenJDK 64-Bit Server VM AdoptOpenJDK (build 11.0.7+10, mixed mode)
+```
