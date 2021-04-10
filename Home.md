@@ -11,10 +11,10 @@ collection of benchmarks are crafted that produce the same outputs but are imple
 | Collection | Description |
 | :--- | :--- |
 | [Coders](Coders.md) | Collection of benchmarks that measure the throughput of encoding and decoding using various Apache Beam Coder implementations. |
-| [Hash Map Value Access](hashmapaccess.md) | Collection of benchmarks that measure the throughput of accessing values from a HashMap. |
-| [Hash Map Value Iteration](hashmapvalueiteration.md) | Collection of benchmarks that measure the throughput of iterating the values of a HashMap using various techniques. |
-| [Json Validation](jsonvalidation.md) | Collection of benchmarks that measure the throughput of validating JSON structure using Jackson. |
-| [Object Mapper Singleton](objectmappersingleton.md) | Collection of benchmarks that measure the throughput of using a singleton ObjectMapper and a prototype ObjectMapper. |
-| [Object Mapper Write String vs. Bytes](objectmapperwrite.md) | Collection of benchmarks that measure the throughput of writing JSON to a byte array using an ObjectMapper. |
-| [Regex](regex.md) | Collection of benchmarks that measure the throughput of regular expression matching using several approaches. |
-| [String Concatenation](stringconcatenation.md) | Collection of benchmarks that measure the throughput of concatenating strings using several approaches. |
+| [Hash Map Value Access](Hash-Map-Value-Access.md) | Collection of benchmarks that measure the throughput of accessing values from a HashMap. |
+| [Hash Map Value Iteration](Hash-Map-Value-Iteration.md) | Collection of benchmarks that measure the throughput of iterating the values of a HashMap using various techniques. |
+| [Json Validation](Json-Validation.md) | Collection of benchmarks that measure the throughput of validating JSON structure using Jackson. |
+| [Object Mapper Singleton](Object-Mapper-Singleton.md) | Collection of benchmarks that measure the throughput of using a singleton ObjectMapper and a prototype ObjectMapper. |
+| [Object Mapper Write Bytes](Object-Mapper-Write-Bytes.md) | Collection of benchmarks that measure the throughput of writing JSON to a byte array using an ObjectMapper. |
+| [Regex](Regex.md) | Collection of benchmarks that measure the throughput of regular expression matching using several approaches. |
+| [String Concatenation](String-Concatenation.md) | Collection of benchmarks that measure the throughput of concatenating strings using several approaches. |
