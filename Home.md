@@ -10,7 +10,7 @@ collection of benchmarks are crafted that produce the same outputs but are imple
 
 | Collection | Description |
 | :--- | :--- |
-| [Coders] | Collection of benchmarks that measure the throughput of encoding and decoding using various Apache Beam Coder implementations. |
+| [Coders](Coders) | Collection of benchmarks that measure the throughput of encoding and decoding using various Apache Beam Coder implementations. |
 | [Hash Map Value Access](Hash-Map-Value-Access) | Collection of benchmarks that measure the throughput of accessing values from a HashMap. |
 | [Hash Map Value Iteration](Hash-Map-Value-Iteration) | Collection of benchmarks that measure the throughput of iterating the values of a HashMap using various techniques. |
 | [Json Validation](Json-Validation) | Collection of benchmarks that measure the throughput of validating JSON structure using Jackson. |
