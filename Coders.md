@@ -8,6 +8,10 @@ This benchmark compares the performance of several Apache Beam `Coder` approache
   1. using `AvroCoder`
   1. using a custom `AtomicCoder`
 
+# Benchmark Implementation
+
+[Coders.java](https://github.com/brentworden/microbenchmarks/blob/main/src/main/java/com/github/brentworden/microbenchmarks/Coders.java)
+
 # Running the Benchmark
 
     java -jar microbenchmarks.jar Coders
