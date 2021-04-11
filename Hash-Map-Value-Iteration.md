@@ -35,27 +35,3 @@ Benchmarks are listed in order from best performer to worst performer.  Relative
 | HashMapValueIteration.iterateValues  | 62.2%            |
 | HashMapValueIteration.iterateEntries | 53.7%            |
 | HashMapValueIteration.iterateKeys    |  0.0%            |
-
-## Environment
-
-### Computer
-
-```
-Model Name:	MacBook Pro
-Model Identifier:	MacBookPro15,1
-Processor Name:	6-Core Intel Core i7
-Processor Speed:	2.6 GHz
-Number of Processors:	1
-Total Number of Cores:	6
-L2 Cache (per Core):	256 KB
-L3 Cache:	12 MB
-Hyper-Threading Technology:	Enabled
-Memory:	16 GB
-```
-
-### Java Runtime
-```
-openjdk version "11.0.7" 2020-04-14
-OpenJDK Runtime Environment AdoptOpenJDK (build 11.0.7+10)
-OpenJDK 64-Bit Server VM AdoptOpenJDK (build 11.0.7+10, mixed mode)
-```
