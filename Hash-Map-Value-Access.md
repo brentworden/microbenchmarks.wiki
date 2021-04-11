@@ -28,7 +28,7 @@ HashMapAccess.getAndNullCheck  thrpt  200  88250.427 ±  823.571  ops/ms
 ## Relative Throughput Improvement
 Benchmarks are listed in order from best performer to worst performer.  Relative improvement is based on the percentage increase compared to the worst performer.  _Higher numbers are better._
 
-| Benchmark                | Rel. Improvement |
-| ------------------------ | ---------------: |
-| HashMapAccess.getAndNullCheck | 7.849%      |
-| HashMapAccess.containsAndGet  | 0.000%      |
+| Benchmark                     | Rel. Improvement |
+| ----------------------------- | ---------------: |
+| HashMapAccess.getAndNullCheck | 7.849%           |
+| HashMapAccess.containsAndGet  | 0.000%           |

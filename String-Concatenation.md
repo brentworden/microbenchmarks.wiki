@@ -34,5 +34,10 @@ StringConcatenation.concatenationUsingStringBuilderWithSmallInitialCapacity  thr
 ## Relative Throughput Improvement
 Benchmarks are listed in order from best performer to worst performer.  Relative improvement is based on the percentage increase compared to the worst performer.  _Higher numbers are better._
 
-| Benchmark                | Rel. Improvement |
-| ------------------------ | ---------------: |                 
+| Benchmark                                                                   | Rel. Improvement |
+| --------------------------------------------------------------------------- | ---------------: |
+| StringConcatenation.concatenationUsingStringBuilderWithLargeInitialCapacity | 61.45%           |
+| StringConcatenation.concatenationUsingStringBuilderWithExactInitialCapacity | 59.35%           |
+| StringConcatenation.concatenationUsingStringBuilderWithSmallInitialCapacity | 21.91%           |
+| StringConcatenation.concatenationUsingAddition                              |  2.62%           |
+| StringConcatenation.concatenationUsingStringBuilder                         |  0.00%           |

@@ -31,7 +31,7 @@ HashMapValueIteration.iterateValues   thrpt  200  6208.678 ±  41.301  ops/ms
 Benchmarks are listed in order from best performer to worst performer.  Relative improvement is based on the percentage increase compared to the worst performer.  _Higher numbers are better._
 
 | Benchmark                            | Rel. Improvement |
-| ------------------------------------ | ---------------: |                 
+| ------------------------------------ | ---------------: |
 | HashMapValueIteration.iterateValues  | 62.2%            |
 | HashMapValueIteration.iterateEntries | 53.7%            |
 | HashMapValueIteration.iterateKeys    |  0.0%            |

@@ -34,7 +34,7 @@ Coders.serializableCoder:bytes  thrpt  200  52778.000                 #
 Benchmarks are listed in order from best performer to worst performer.  Relative improvement is based on the percentage increase compared to the worst performer.  _Higher numbers are better._
 
 | Benchmark                | Rel. Improvement |
-| ------------------------ | ---------------: |                 
+| ------------------------ | ---------------: |
 | Coders.customCoder       | 2957%            |
 | Coders.avroCoder         |  494%            |
 | Coders.serializableCoder |    0%            |

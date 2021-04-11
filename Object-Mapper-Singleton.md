@@ -23,5 +23,7 @@ ObjectMapperSingleton.singletonObjectMapper  thrpt  200  424695.350 ± 4460.157 
 ## Relative Throughput Improvement
 Benchmarks are listed in order from best performer to worst performer.  Relative improvement is based on the percentage increase compared to the worst performer.  _Higher numbers are better._
 
-| Benchmark                | Rel. Improvement |
-| ------------------------ | ---------------: |                 
+| Benchmark                                   | Rel. Improvement |
+| ------------------------------------------- | ---------------: |
+| ObjectMapperSingleton.singletonObjectMapper | 23217%           |
+| ObjectMapperSingleton.prototypeObjectMapper |     0%           |

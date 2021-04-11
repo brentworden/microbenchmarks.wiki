@@ -28,5 +28,7 @@ ObjectMapperWriteObjectAsBytes.writeStringConvertToBytes  thrpt  200  593.914 ±
 ## Relative Throughput Improvement
 Benchmarks are listed in order from best performer to worst performer.  Relative improvement is based on the percentage increase compared to the worst performer.  _Higher numbers are better._
 
-| Benchmark                | Rel. Improvement |
-| ------------------------ | ---------------: |                 
+| Benchmark                                                | Rel. Improvement |
+| -------------------------------------------------------- | ---------------: |
+| ObjectMapperWriteObjectAsBytes.writeStringConvertToBytes | 26.51%           |
+| ObjectMapperWriteObjectAsBytes.writeBytes                |  0.00%           |

@@ -34,5 +34,30 @@ JsonValidation.validationUsingObjectMapperReadTree_Valid             thrpt  200 
 ## Relative Throughput Improvement
 Benchmarks are listed in order from best performer to worst performer.  Relative improvement is based on the percentage increase compared to the worst performer.  _Higher numbers are better._
 
-| Benchmark                | Rel. Improvement |
-| ------------------------ | ---------------: |                 
+### Valid JSON
+
+| Benchmark                                                | Rel. Improvement |
+| -------------------------------------------------------- | ---------------: |
+| JsonValidation.validationUsingJsonParser_Valid           | 69.46%           |
+| JsonValidation.validationUsingObjectMapperReadTree_Valid |  0.00%           |
+
+## Invalid JSON at the beginning
+
+| Benchmark                                                           | Rel. Improvement |
+| ------------------------------------------------------------------- | ---------------: |
+| JsonValidation.validationUsingObjectMapperReadTree_InvalidBeginning | 1717%            |
+| JsonValidation.validationUsingJsonParser_InvalidBeginning           |    0%            |
+
+## Invalid JSON at the ending
+
+| Benchmark                                                        | Rel. Improvement |
+| ---------------------------------------------------------------- | ---------------: |
+| JsonValidation.validationUsingJsonParser_InvalidEnding           | 38.12%           |
+| JsonValidation.validationUsingObjectMapperReadTree_InvalidEnding |  0.00%           |
+
+## Invalid JSON in the middle
+
+| Benchmark                                                        | Rel. Improvement |
+| ---------------------------------------------------------------- | ---------------: |
+| JsonValidation.validationUsingJsonParser_InvalidMiddle           | 44.68%           |
+| JsonValidation.validationUsingObjectMapperReadTree_InvalidMiddle |  0.00%           |

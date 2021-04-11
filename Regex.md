@@ -28,5 +28,7 @@ Regex.matchesUsingString   thrpt  200   5634.205 ±  86.594  ops/ms
 ## Relative Throughput Improvement
 Benchmarks are listed in order from best performer to worst performer.  Relative improvement is based on the percentage increase compared to the worst performer.  _Higher numbers are better._
 
-| Benchmark                | Rel. Improvement |
-| ------------------------ | ---------------: |                 
+| Benchmark                 | Rel. Improvement |
+| ------------------------- | ---------------: |
+| Regex.matchesUsingPattern | 252.2%           |
+| Regex.matchesUsingString  |   0.0%           |
