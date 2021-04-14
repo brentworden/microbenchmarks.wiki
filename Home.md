@@ -12,6 +12,7 @@ collection of benchmarks are crafted that produce the same outputs but are imple
 | [Hash Map Value Access](Hash-Map-Value-Access) | Collection of benchmarks that measure the throughput of accessing values from a HashMap. |
 | [Hash Map Value Iteration](Hash-Map-Value-Iteration) | Collection of benchmarks that measure the throughput of iterating the values of a HashMap using various techniques. |
 | [Json Validation](Json-Validation) | Collection of benchmarks that measure the throughput of validating JSON structure using Jackson. |
+| [Lazy Initialize Singleton](Lazy-Initialize-Singleton) | Collection of benchmarks that measure the throughput of accessing a lazy initialized singleton that is created using several approaches. |
 | [Object Mapper Singleton](Object-Mapper-Singleton) | Collection of benchmarks that measure the throughput of using a singleton ObjectMapper and a prototype ObjectMapper. |
 | [Object Mapper Write Object as Bytes](Object-Mapper-Write-Object-As-Bytes) | Collection of benchmarks that measure the throughput of writing JSON to a byte array using an ObjectMapper. |
 | [Regex](Regex) | Collection of benchmarks that measure the throughput of regular expression matching using several approaches. |

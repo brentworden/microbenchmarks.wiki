@@ -4,6 +4,7 @@
   * [Hash Map Value Access](Hash-Map-Value-Access)
   * [Hash Map Value Iteration](Hash-Map-Value-Iteration)
   * [Json Validation](Json-Validation)
+  * [Lazy Initialize Singleton](Lazy-Initialize-Singleton)
   * [Object Mapper Singleton](Object-Mapper-Singleton)
   * [Object Mapper Write Object as Bytes](Object-Mapper-Write-Object-As-Bytes)
   * [Regex](Regex)
