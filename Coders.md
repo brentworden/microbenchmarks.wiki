@@ -22,12 +22,12 @@ This benchmark compares the performance of several Apache Beam `Coder` approache
 
 ```
 Benchmark                        Mode  Cnt      Score     Error   Units
-Coders.avroCoder                thrpt  200   1190.121 ±  44.961  ops/ms
-Coders.avroCoder:bytes          thrpt  200  21920.000                 #
-Coders.customCoder              thrpt  200   6122.284 ± 131.688  ops/ms
-Coders.customCoder:bytes        thrpt  200  19907.000                 #
-Coders.serializableCoder        thrpt  200    200.262 ±   2.040  ops/ms
-Coders.serializableCoder:bytes  thrpt  200  52778.000                 #
+Coders.avroCoder                thrpt  200   1197.705 ± 47.137  ops/ms
+Coders.avroCoder:bytes          thrpt  200  20168.000                #
+Coders.customCoder              thrpt  200   3515.005 ± 90.937  ops/ms
+Coders.customCoder:bytes        thrpt  200  19417.000                #
+Coders.serializableCoder        thrpt  200    208.449 ±  3.483  ops/ms
+Coders.serializableCoder:bytes  thrpt  200  53037.000                #
 ```
 
 ## Relative Throughput Improvement
@@ -35,8 +35,8 @@ Benchmarks are listed in order from best performer to worst performer.  Relative
 
 | Benchmark                | Rel. Improvement |
 | ------------------------ | ---------------: |
-| Coders.customCoder       | 2957%            |
-| Coders.avroCoder         |  494%            |
+| Coders.customCoder       | 1586%            |
+| Coders.avroCoder         |  475%            |
 | Coders.serializableCoder |    0%            |
 
 ## Relative Encoding Size Improvement
@@ -44,6 +44,6 @@ Benchmarks are listed in order from best performer to worst performer.  Relative
 
 | Benchmark.                     | Rel. Improvement |
 | ------------------------------ | ---------------: |                 
-| Coders.customCoder:bytes       | -62.28%          |
-| Coders.avroCoder:bytes         | -58.47%          |
+| Coders.customCoder:bytes       | -63.39%          |
+| Coders.avroCoder:bytes         | -61.97%          |
 | Coders.serializableCoder:bytes |   0.00%          |
